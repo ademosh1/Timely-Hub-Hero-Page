@@ -1,0 +1,150 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+body{
+    height: 100vh;
+    width: 100%;
+    /* background-color: blueviolet; */
+}
+
+.Header-Container{
+    height: 130px;
+    width: 100%;
+    /* background-color: brown; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Header-Wrapper{
+    height: 65%;
+    width: 85%;
+    background-color: white;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.Logo{
+    height: 80%;
+    width: 18%;
+    /* background-color: blue; */
+
+    & img{
+        height: 100%;
+        width: 100%;
+        object-fit: contain;
+        object-position: center;
+
+    }
+}
+
+.navs{
+    height: 80%;
+    width: 50%;
+    /* background-color: red; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    & li{
+        list-style-type: none;
+        font-size: 18px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+}
+
+button{
+    height: 50px;
+    width: 120px;
+    background-color: green;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.Hero-Container{
+    height: 500px;
+    width: 100%;
+    /* background-color: blue; */
+    display: flex;
+    justify-content: center;
+}
+
+.Hero-Wrapper{
+    height: 100%;
+    width: 85%;
+    /* background-color: gold; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.Hero-Text{
+    height: 300px;
+    width: 45%;
+    /* background-color: aqua; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    & h1{
+        font-size: 40px;
+        font-weight: 700;
+    }
+
+    & h3{
+        font-size: 20px;
+        font-weight: 700;
+        color: green;
+    }
+
+    & p{
+        font-size: 19px;
+        font-weight: 400;
+        color: gray;
+        line-height: 30px;
+    }
+
+    & span{
+        font-weight: 700;
+        color: black;
+    }
+}
+
+.Hero-Image{
+    height: 99%;
+    width: 43%;
+    /* background-color: gray; */
+
+    & img{
+        height: 100%;
+        width: 100%;
+        object-fit: fill;
+        object-position: center;
+    }
+}
+
+.btns{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+
+    & a{
+        font-size: 16px;
+        text-decoration: none;
+        color: black;
+        font-weight: 500;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    & a:hover{
+        text-decoration: underline;
+    }
+}
